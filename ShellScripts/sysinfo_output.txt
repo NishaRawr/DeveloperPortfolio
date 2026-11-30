@@ -1,0 +1,20 @@
+==========================================
+Name: Nisha Rawat | Roll No: KRMU2666538 | Date: Sun Nov 29 06:41:54 UTC 2026
+==========================================
+
+--- CPU ---
+Model: Intel(R) Core(TM) i7-6600U CPU @ 2.60GHz
+Cores: 4
+
+--- Memory ---
+Total: 3.8Gi  Used: 462Mi
+
+--- Top 3 Processes by CPU ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.3  24260 15432 ?        Ss   06:02   0:01 /sbin/init
+root          98  0.0  0.3  34664 11872 ?        Ss   06:02   0:01 /usr/lib/systemd/systemd-udevd
+root        1794  0.0  0.3 1865776 15192 ?       Ssl  06:33   0:00 /usr/libexec/wsl-pro-service
+
+==========================================
+Report generated successfully.
+==========================================
