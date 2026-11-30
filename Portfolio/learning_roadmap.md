@@ -1,6 +1,6 @@
 # Learning Roadmap - Nisha Rawat
 
-B.Tech CSE, K.R. Mangalam University (Batch 2024-28)
+B.Tech CSE, K.R. Mangalam University (Batch 2026-30)
 
 ## Semester 1 (Current)
 - **Skills learned:** Linux commands, Bash shell scripting, Git and GitHub, REST APIs with curl and jq, Markdown documentation

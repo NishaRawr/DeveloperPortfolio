@@ -1,7 +1,7 @@
 # System Profile
 
 **Name:** Nisha Rawat
-**University:** K.R. Mangalam University (Batch 2024-28)
+**University:** K.R. Mangalam University (Batch 2026-30)
 
 ## Hardware and OS Specifications
 
